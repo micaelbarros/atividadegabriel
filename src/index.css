@@ -1,0 +1,52 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.app-bg {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+}
+
+.todo-card {
+  width: 100%;
+  max-width: 450px;
+  border-radius: 15px;
+  background: #ffffff;
+}
+
+h2 {
+  font-weight: bold;
+  color: #1e293b;
+}
+
+.list-group-item {
+  border: none;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  background: #f1f5f9;
+  transition: 0.2s;
+}
+
+.list-group-item:hover {
+  transform: scale(1.02);
+  background: #e2e8f0;
+}
+
+.btn-success {
+  background: #22c55e;
+  border: none;
+}
+
+.btn-success:hover {
+  background: #16a34a;
+}
+
+.btn-danger {
+  background: #ef4444;
+  border: none;
+}
+
+.btn-danger:hover {
+  background: #dc2626;
+}
